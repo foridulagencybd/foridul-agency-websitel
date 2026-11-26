@@ -3,93 +3,99 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Foridul Agency Consultancy | Travel Agency</title>
+<title>Foridul | Web Designer</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;color:#17243b;line-height:1.6}
-header{background:#102b50;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-size:21px;font-weight:bold}
-nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
-.hero{min-height:490px;background:linear-gradient(90deg,rgba(5,25,48,.85),rgba(5,25,48,.25)),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600') center/cover;display:flex;align-items:center;padding:60px 9%;color:white}
-.hero h1{font-size:clamp(35px,6vw,58px);line-height:1.15;max-width:650px}
-.hero p{font-size:18px;margin:20px 0}
-.btn{display:inline-block;background:#ffc928;color:#102b50;padding:13px 25px;border-radius:5px;text-decoration:none;font-weight:bold}
+body{font-family:Arial,sans-serif;background:#0b1220;color:white;line-height:1.7}
+header{background:#111c30;padding:20px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:25px;font-weight:bold;color:#facc15}
+nav a{color:white;text-decoration:none;margin:0 10px}
+.hero{min-height:480px;padding:90px 8%;display:flex;align-items:center;background:linear-gradient(120deg,#0b1220,#18345a)}
+.hero h1{font-size:clamp(38px,6vw,65px);line-height:1.2}
+.hero h1 span{color:#facc15}
+.hero p{color:#cbd5e1;margin:20px 0;max-width:600px}
+.btn{display:inline-block;background:#facc15;color:#111827;padding:12px 25px;border-radius:6px;text-decoration:none;font-weight:bold}
 section{padding:65px 8%;text-align:center}
-h2{font-size:32px;color:#102b50;margin-bottom:15px}
-.intro{max-width:700px;margin:0 auto 30px;color:#657187}
+h2{font-size:32px;color:#facc15;margin-bottom:18px}
+.muted{color:#cbd5e1;max-width:700px;margin:auto}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:30px}
-.card{padding:27px 20px;background:#f3f7fc;border-radius:10px}
-.card h3{color:#102b50;margin:12px 0}
-.icon{font-size:38px}
-.about{background:#f3f7fc}
-.contact{background:#102b50;color:white}
-.contact h2{color:white}
+.card{background:#17243a;padding:25px;border-radius:12px;border:1px solid #293b57}
+.card h3{color:#facc15;margin-bottom:10px}
+.card p{color:#cbd5e1}
+.about,.contact{background:#111c30}
 .contact p{margin:12px}
-footer{background:#091c33;color:white;text-align:center;padding:20px}
-.whatsapp{position:fixed;bottom:20px;right:20px;background:#20c66b;color:white;padding:14px 18px;border-radius:30px;text-decoration:none;font-weight:bold;box-shadow:0 3px 12px #555}
-@media(max-width:600px){header{gap:12px}nav a{display:inline-block;margin:5px;font-size:13px}.hero{min-height:420px}}
+footer{text-align:center;padding:22px;background:#080e19;color:#cbd5e1}
+nav a:hover{color:#facc15}
+.btn:hover{opacity:.85}
+@media(max-width:600px){header{gap:15px}nav a{display:inline-block;margin:5px;font-size:13px}.hero{padding:70px 8%}}
 </style>
 </head>
 <body>
-
 <header>
-<div class="logo">Foridul Agency Consultancy</div>
+<div class="logo">FORIDUL.</div>
 <nav>
 <a href="#home">Home</a>
 <a href="#about">About</a>
-<a href="#services">Services</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
 <a href="#contact">Contact</a>
 </nav>
 </header>
 
 <div class="hero" id="home">
 <div>
-<h1>Explore The World With Us</h1>
-<p>Your journey, our care. Let's make your travel dreams come true.</p>
-<a class="btn" href="#services">Explore Services</a>
+<p>HELLO, WELCOME TO MY PORTFOLIO</p>
+<h1>I'm <span>Foridul</span><br>Web Designer</h1>
+<p>I create beautiful, modern and responsive websites for businesses and individuals. Let's build something amazing together!</p>
+<a class="btn" href="#projects">View My Work</a>
 </div>
 </div>
 
 <section id="about" class="about">
-<h2>About Us</h2>
-<p class="intro">Welcome to Foridul Agency Consultancy. We are here to help you plan your journeys with care, convenience and friendly support.</p>
+<h2>About Me</h2>
+<p class="muted">Hello! I am Foridul. I am learning web design and building my skills to create beautiful websites. My goal is to help businesses grow online with modern website designs.</p>
 </section>
 
-<section id="services">
-<h2>Our Travel Services</h2>
-<p class="intro">Explore our travel support services and plan your next journey with us.</p>
+<section id="skills">
+<h2>My Skills</h2>
+<p class="muted">These are the web design technologies I am learning.</p>
 <div class="cards">
-<div class="card"><div class="icon">🏞️</div><h3>Domestic Tours</h3><p>Explore beautiful destinations across Bangladesh.</p></div>
-<div class="card"><div class="icon">✈️</div><h3>International Travel</h3><p>Get assistance with planning your international trips.</p></div>
-<div class="card"><div class="icon">🏨</div><h3>Hotel Booking</h3><p>Get help finding suitable accommodation for your trip.</p></div>
-<div class="card"><div class="icon">🎫</div><h3>Air Ticket Support</h3><p>Get assistance with flight ticket enquiries.</p></div>
-<div class="card"><div class="icon">🧳</div><h3>Tour Planning</h3><p>Get help planning a trip that suits your needs.</p></div>
-<div class="card"><div class="icon">🌍</div><h3>Travel Guidance</h3><p>Friendly guidance for your travel plans.</p></div>
+<div class="card"><h3>HTML</h3><p>Website structure</p></div>
+<div class="card"><h3>CSS</h3><p>Website styling and design</p></div>
+<div class="card"><h3>JavaScript</h3><p>Website interaction - learning</p></div>
+<div class="card"><h3>Responsive Design</h3><p>Mobile-friendly websites</p></div>
 </div>
 </section>
 
-<section class="about">
-<h2>Why Choose Us?</h2>
+<section id="projects" class="about">
+<h2>My Projects</h2>
+<p class="muted">Here are some of my practice projects.</p>
 <div class="cards">
-<div class="card"><h3>Friendly Support</h3><p>We are happy to assist with your travel enquiries.</p></div>
-<div class="card"><h3>Travel Guidance</h3><p>Helpful guidance for planning your journey.</p></div>
-<div class="card"><h3>Easy Contact</h3><p>Contact us directly for information and assistance.</p></div>
+<div class="card"><h3>Travel Agency Website</h3><p>A website project for a travel agency.</p></div>
+<div class="card"><h3>Personal Portfolio</h3><p>This is my personal web designer portfolio.</p></div>
+<div class="card"><h3>Business Website</h3><p>Modern website design for businesses.</p></div>
+</div>
+</section>
+
+<section>
+<h2>My Services</h2>
+<div class="cards">
+<div class="card"><h3>Website Design</h3><p>Clean and modern website layouts.</p></div>
+<div class="card"><h3>Business Website</h3><p>Websites for small businesses.</p></div>
+<div class="card"><h3>Responsive Design</h3><p>Websites for phones and computers.</p></div>
 </div>
 </section>
 
 <section id="contact" class="contact">
-<h2>Contact Us</h2>
-<p>For travel enquiries and assistance, contact us on WhatsApp.</p>
-<p><strong>Foridul Agency Consultancy</strong></p>
+<h2>Contact Me</h2>
+<p>If you need a website, feel free to contact me.</p>
 <p>WhatsApp: +8801606360320</p>
-<a class="btn" href="https://wa.me/8801606360320">Chat on WhatsApp</a>
+<a class="btn" href="https://wa.me/8801606360320">Contact on WhatsApp</a>
 </section>
 
 <footer>
-<p>© 2026 Foridul Agency Consultancy. All Rights Reserved.</p>
+<p>© 2026 Foridul. All Rights Reserved.</p>
+<p>Web Designer Portfolio</p>
 </footer>
-
-<a class="whatsapp" href="https://wa.me/8801606360320">WhatsApp</a>
-
 </body>
 </html>
