@@ -1,215 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Foridul Agency Consultancy</title>
-  <meta name="description" content="Foridul Agency Consultancy - Professional business consultancy and digital solutions.">
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: Arial, sans-serif;
-    }
-
-    body {
-      background: #f8fafc;
-      color: #172554;
-      line-height: 1.6;
-    }
-
-    header {
-      background: #102a56;
-      color: white;
-      padding: 20px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
-
-    header h2 {
-      font-size: 21px;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 18px;
-      font-size: 14px;
-    }
-
-    .hero {
-      background: linear-gradient(120deg, #102a56, #1769aa);
-      color: white;
-      text-align: center;
-      padding: 100px 20px;
-    }
-
-    .hero h1 {
-      font-size: clamp(32px, 6vw, 48px);
-      margin-bottom: 15px;
-    }
-
-    .hero p {
-      max-width: 650px;
-      margin: 0 auto 25px;
-      color: #e2e8f0;
-    }
-
-    .btn {
-      display: inline-block;
-      background: #fbbf24;
-      color: #172554;
-      padding: 12px 25px;
-      text-decoration: none;
-      border-radius: 6px;
-      font-weight: bold;
-    }
-
-    section {
-      padding: 65px 8%;
-      text-align: center;
-    }
-
-    section h2 {
-      font-size: 30px;
-      margin-bottom: 20px;
-    }
-
-    .about p {
-      max-width: 750px;
-      margin: auto;
-      color: #475569;
-    }
-
-    .services {
-      background: #eaf1fa;
-    }
-
-    .service-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-      margin-top: 30px;
-    }
-
-    .service-card {
-      background: white;
-      padding: 30px 20px;
-      border-radius: 10px;
-      box-shadow: 0 4px 15px #0000000c;
-    }
-
-    .service-card h3 {
-      margin-bottom: 10px;
-      color: #1769aa;
-    }
-
-    .service-card p {
-      color: #64748b;
-    }
-
-    .contact p {
-      margin: 10px;
-      color: #475569;
-    }
-
-    footer {
-      background: #102a56;
-      color: white;
-      text-align: center;
-      padding: 22px;
-    }
-
-    @media (max-width: 600px) {
-      header {
-        justify-content: center;
-        text-align: center;
-      }
-
-      nav a {
-        margin: 5px;
-        display: inline-block;
-      }
-
-      .hero {
-        padding: 75px 20px;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foridul Agency Consultancy | Travel Agency</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;color:#17243b;line-height:1.6}
+header{background:#102b50;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:21px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
+.hero{min-height:490px;background:linear-gradient(90deg,rgba(5,25,48,.85),rgba(5,25,48,.25)),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600') center/cover;display:flex;align-items:center;padding:60px 9%;color:white}
+.hero h1{font-size:clamp(35px,6vw,58px);line-height:1.15;max-width:650px}
+.hero p{font-size:18px;margin:20px 0}
+.btn{display:inline-block;background:#ffc928;color:#102b50;padding:13px 25px;border-radius:5px;text-decoration:none;font-weight:bold}
+section{padding:65px 8%;text-align:center}
+h2{font-size:32px;color:#102b50;margin-bottom:15px}
+.intro{max-width:700px;margin:0 auto 30px;color:#657187}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:30px}
+.card{padding:27px 20px;background:#f3f7fc;border-radius:10px}
+.card h3{color:#102b50;margin:12px 0}
+.icon{font-size:38px}
+.about{background:#f3f7fc}
+.contact{background:#102b50;color:white}
+.contact h2{color:white}
+.contact p{margin:12px}
+footer{background:#091c33;color:white;text-align:center;padding:20px}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#20c66b;color:white;padding:14px 18px;border-radius:30px;text-decoration:none;font-weight:bold;box-shadow:0 3px 12px #555}
+@media(max-width:600px){header{gap:12px}nav a{display:inline-block;margin:5px;font-size:13px}.hero{min-height:420px}}
+</style>
 </head>
-
 <body>
 
-  <header>
-    <h2>Foridul Agency</h2>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<header>
+<div class="logo">Foridul Agency Consultancy</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
 
-  <section class="hero" id="home">
-    <h1>Foridul Agency Consultancy</h1>
-    <p>
-      Helping businesses grow with smart strategies,
-      professional consultancy and digital solutions.
-    </p>
-    <a href="#contact" class="btn">Contact Us</a>
-  </section>
+<div class="hero" id="home">
+<div>
+<h1>Explore The World With Us</h1>
+<p>Your journey, our care. Let's make your travel dreams come true.</p>
+<a class="btn" href="#services">Explore Services</a>
+</div>
+</div>
 
-  <section class="about" id="about">
-    <h2>About Us</h2>
-    <p>
-      Welcome to Foridul Agency Consultancy.
-      We aim to help businesses achieve their goals
-      through professional guidance, creative ideas
-      and effective business solutions.
-    </p>
-  </section>
+<section id="about" class="about">
+<h2>About Us</h2>
+<p class="intro">Welcome to Foridul Agency Consultancy. We are here to help you plan your journeys with care, convenience and friendly support.</p>
+</section>
 
-  <section class="services" id="services">
-    <h2>Our Services</h2>
+<section id="services">
+<h2>Our Travel Services</h2>
+<p class="intro">Explore our travel support services and plan your next journey with us.</p>
+<div class="cards">
+<div class="card"><div class="icon">🏞️</div><h3>Domestic Tours</h3><p>Explore beautiful destinations across Bangladesh.</p></div>
+<div class="card"><div class="icon">✈️</div><h3>International Travel</h3><p>Get assistance with planning your international trips.</p></div>
+<div class="card"><div class="icon">🏨</div><h3>Hotel Booking</h3><p>Get help finding suitable accommodation for your trip.</p></div>
+<div class="card"><div class="icon">🎫</div><h3>Air Ticket Support</h3><p>Get assistance with flight ticket enquiries.</p></div>
+<div class="card"><div class="icon">🧳</div><h3>Tour Planning</h3><p>Get help planning a trip that suits your needs.</p></div>
+<div class="card"><div class="icon">🌍</div><h3>Travel Guidance</h3><p>Friendly guidance for your travel plans.</p></div>
+</div>
+</section>
 
-    <div class="service-grid">
+<section class="about">
+<h2>Why Choose Us?</h2>
+<div class="cards">
+<div class="card"><h3>Friendly Support</h3><p>We are happy to assist with your travel enquiries.</p></div>
+<div class="card"><h3>Travel Guidance</h3><p>Helpful guidance for planning your journey.</p></div>
+<div class="card"><h3>Easy Contact</h3><p>Contact us directly for information and assistance.</p></div>
+</div>
+</section>
 
-      <div class="service-card">
-        <h3>Business Consultancy</h3>
-        <p>Strategic guidance to help businesses grow.</p>
-      </div>
+<section id="contact" class="contact">
+<h2>Contact Us</h2>
+<p>For travel enquiries and assistance, contact us on WhatsApp.</p>
+<p><strong>Foridul Agency Consultancy</strong></p>
+<p>WhatsApp: +8801606360320</p>
+<a class="btn" href="https://wa.me/8801606360320">Chat on WhatsApp</a>
+</section>
 
-      <div class="service-card">
-        <h3>Digital Solutions</h3>
-        <p>Modern digital solutions for your business.</p>
-      </div>
+<footer>
+<p>© 2026 Foridul Agency Consultancy. All Rights Reserved.</p>
+</footer>
 
-      <div class="service-card">
-        <h3>Marketing Strategy</h3>
-        <p>Marketing ideas to reach more customers.</p>
-      </div>
-
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <h2>Contact Us</h2>
-    <p>Let's discuss your business goals.</p>
-    <p>Email: your-email@example.com</p>
-    <p>Phone: +8801XXXXXXXXX</p>
-    <a href="mailto:your-email@example.com" class="btn">
-      Send Email
-    </a>
-  </section>
-
-  <footer>
-    <p>© 2026 Foridul Agency Consultancy. All Rights Reserved.</p>
-  </footer>
+<a class="whatsapp" href="https://wa.me/8801606360320">WhatsApp</a>
 
 </body>
 </html>
