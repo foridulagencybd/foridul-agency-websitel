@@ -61,5 +61,22 @@ footer{background:#101d36;color:white;text-align:center;padding:25px}
 <p>© 2026 Foridul Virtual Number</p>
 <p>All Rights Reserved.</p>
 </footer>
+  <script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-app.js";
+
+import { getAuth } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-auth.js";
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyDTHgLjL9Kh-3U1Z9-R9UEwE0X-Eixo2HA",
+  authDomain: "foridul-virtual-number.firebaseapp.com",
+  projectId: "foridul-virtual-number",
+  storageBucket: "foridul-virtual-number.firebasestorage.app",
+  messagingSenderId: "7397505616",
+  appId: "1:7397505616:web:ed47d118c94366142bef55",
+  measurementId: "G-4J9C9W347E"
+};
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+</script>    
 </body>
 </html>
