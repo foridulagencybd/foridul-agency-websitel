@@ -1,70 +1,199 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Foridul Virtual Number</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f4f7fc;color:#17243c}
-header{background:#101d36;color:white;padding:20px;text-align:center}
-header h2{margin:0;color:#f4c542}
-nav{background:#192b4b;padding:14px;text-align:center}
-nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
-.hero{background:#101d36;color:white;text-align:center;padding:65px 18px}
-.hero h1{font-size:32px}
-.hero span{color:#f4c542}
-.btn{display:inline-block;background:#f4c542;color:#101d36;padding:13px 25px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:15px}
-.container{padding:30px 18px;max-width:950px;margin:auto}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.card{background:white;padding:24px;border-radius:12px;text-align:center;box-shadow:0 3px 14px #0001}
-.card h3{color:#172c50}
-footer{background:#101d36;color:white;text-align:center;padding:25px}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f5fa;
+  color: #17233f;
+}
+
+header {
+  background: #101d3b;
+  color: white;
+  padding: 25px 15px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  color: #ffcc33;
+}
+
+nav {
+  background: #1b2c50;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+.container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px #ddd;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #101d3b;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  background: #ffcc33;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+button:hover {
+  background: #f0b900;
+}
+
+#accountMessage {
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  background: #101d3b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
 </style>
 </head>
-<body>
-<header>
-<h2>FORIDUL VIRTUAL NUMBER</h2>
-<p>Your Global Number Service</p>
-</header>
-<nav>
-<a href="#home">Home</a>
-<a href="#services">Services</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
-</nav>
-<section class="hero" id="home">
-<h1>Welcome to <span>Foridul</span></h1>
-<h2>Virtual Number Services</h2>
-<p>International Numbers, SMS and Business Calling.</p>
-<a class="btn" href="#services">Explore Services</a>
-</section>
-<section class="container" id="services">
-<h2 style="text-align:center">Our Services</h2>
-<div class="cards">
-<div class="card"><h3>🌍 International Numbers</h3><p>Explore supported countries and number services.</p></div>
-<div class="card"><h3>✉️ SMS Services</h3><p>Authorized SMS receiving services.</p></div>
-<div class="card"><h3>📞 Business Calling</h3><p>Business communication solutions.</p></div>
-<div class="card"><h3>👤 Customer Panel</h3><p>Customer account and order management.</p></div>
-</div>
-</section>
-<section class="container" id="about">
-<h2>About Us</h2>
-<p>Foridul Virtual Number provides information about international virtual number and business communication services.</p>
-</section>
-<section class="container" id="contact">
-<h2>Contact Us</h2>
-<p>Contact our team for business inquiries and support.</p>
-</section>
-<footer>
-<p>© 2026 Foridul Virtual Number</p>
-<p>All Rights Reserved.</p>
-</footer>
-  <script type="module">
-import { initializeApp } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-app.js";
 
-import { getAuth } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-auth.js";
+<body>
+
+<header>
+  <h1>Foridul Virtual Number</h1>
+  <p>Your Trusted Virtual Number Service</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#account">Account</a>
+</nav>
+
+<section class="container" id="home">
+  <div class="card">
+    <h2>Welcome to Foridul</h2>
+    <p style="text-align:center;">
+      Create your account and access our Virtual Number service.
+    </p>
+  </div>
+</section>
+
+<section class="container" id="account">
+  <div class="card">
+
+    <h2>Customer Registration</h2>
+
+    <input
+      id="regEmail"
+      type="email"
+      placeholder="Enter Your Email"
+    >
+
+    <input
+      id="regPassword"
+      type="password"
+      placeholder="Create Password (minimum 6 characters)"
+    >
+
+    <button id="registerBtn">Register</button>
+
+    <hr style="margin:25px 0;">
+
+    <h2>Customer Login</h2>
+
+    <input
+      id="loginEmail"
+      type="email"
+      placeholder="Enter Your Email"
+    >
+
+    <input
+      id="loginPassword"
+      type="password"
+      placeholder="Enter Your Password"
+    >
+
+    <button id="loginBtn">Login</button>
+
+    <button id="logoutBtn">Logout</button>
+
+    <p id="accountMessage"></p>
+
+    <p id="userInfo" style="text-align:center;"></p>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Foridul Virtual Number. All Rights Reserved.</p>
+</footer>
+
+<script type="module">
+
+import { initializeApp } from
+"https://www.gstatic.com/firebasejs/12.0.0/firebase-app.js";
+
+import {
+  getAuth,
+  createUserWithEmailAndPassword,
+  signInWithEmailAndPassword,
+  signOut,
+  onAuthStateChanged
+} from
+"https://www.gstatic.com/firebasejs/12.0.0/firebase-auth.js";
+
+
+/* আপনার Firebase Configuration এখানে বসান */
+
+const firebaseConfig = {
+  apiKey: "YOUR_API_KEY",
+  // Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
   apiKey: "AIzaSyDTHgLjL9Kh-3U1Z9-R9UEwE0X-Eixo2HA",
@@ -75,55 +204,121 @@ const firebaseConfig = {
   appId: "1:7397505616:web:ed47d118c94366142bef55",
   measurementId: "G-4J9C9W347E"
 };
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
+  authDomain: "YOUR_AUTH_DOMAIN",
+  projectId: "YOUR_PROJECT_ID",
+  // Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyDTHgLjL9Kh-3U1Z9-R9UEwE0X-Eixo2HA",
+  authDomain: "foridul-virtual-number.firebaseapp.com",
+  projectId: "foridul-virtual-number",
+  storageBucket: "foridul-virtual-number.firebasestorage.app",
+  messagingSenderId: "7397505616",
+  appId: "1:7397505616:web:ed47d118c94366142bef55",
+  measurementId: "G-4J9C9W347E"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);  
+  storageBucket: "YOUR_STORAGE_BUCKET",
+  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+  appId: "YOUR_APP_ID"
+};
+
+
+/* Firebase চালু */
+
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 
-import {
-  createUserWithEmailAndPassword,
-  signInWithEmailAndPassword,
-  signOut,
-  onAuthStateChanged
-} from "https://www.gstatic.com/firebasejs/12.0.0/firebase-auth.js";
+const message = document.getElementById("accountMessage");
+const userInfo = document.getElementById("userInfo");
 
-window.registerUser = async function() {
+
+/* Registration */
+
+document.getElementById("registerBtn").onclick =
+async function() {
+
   const email = document.getElementById("regEmail").value;
   const password = document.getElementById("regPassword").value;
 
   try {
     await createUserWithEmailAndPassword(auth, email, password);
-    document.getElementById("accountMessage").textContent =
-      "Account created successfully!";
+
+    message.textContent = "Account created successfully!";
+    message.style.color = "green";
+
   } catch (error) {
-    document.getElementById("accountMessage").textContent =
-      error.message;
+    message.textContent = error.message;
+    message.style.color = "red";
   }
 };
 
-window.loginUser = async function() {
+
+/* Login */
+
+document.getElementById("loginBtn").onclick =
+async function() {
+
   const email = document.getElementById("loginEmail").value;
   const password = document.getElementById("loginPassword").value;
 
   try {
     await signInWithEmailAndPassword(auth, email, password);
-    document.getElementById("accountMessage").textContent =
-      "Login successful!";
+
+    message.textContent = "Login successful!";
+    message.style.color = "green";
+
   } catch (error) {
-    document.getElementById("accountMessage").textContent =
-      error.message;
+    message.textContent = error.message;
+    message.style.color = "red";
   }
 };
 
-window.logoutUser = async function() {
+
+/* Logout */
+
+document.getElementById("logoutBtn").onclick =
+async function() {
+
   try {
     await signOut(auth);
-    document.getElementById("accountMessage").textContent =
-      "Logged out successfully!";
+
+    message.textContent = "Logout successful!";
+    message.style.color = "green";
+
   } catch (error) {
-    document.getElementById("accountMessage").textContent =
-      error.message;
+    message.textContent = error.message;
+    message.style.color = "red";
   }
 };
-    
-</script>    
+
+
+/* User Login Status */
+
+onAuthStateChanged(auth, (user) => {
+
+  if (user) {
+    userInfo.textContent = "Logged in: " + user.email;
+  } else {
+    userInfo.textContent = "You are not logged in.";
+  }
+
+});
+
+</script>
+
 </body>
 </html>
